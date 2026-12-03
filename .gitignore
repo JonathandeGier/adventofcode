@@ -2,3 +2,5 @@ input
 visuals
 env
 __pycache__
+
+.idea/
